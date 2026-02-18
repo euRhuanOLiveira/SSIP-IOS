@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Preços Públicos - Ilhéus",
+  "description": "Ferramenta oficial para simulação de taxas e serviços públicos da Prefeitura Municipal de Ilhéus, baseada no Decreto de 2025.",
+  "requestFramePermissions": []
+}
